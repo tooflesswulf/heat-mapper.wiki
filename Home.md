@@ -4,7 +4,7 @@ todo-
 
 Finished:
 
-test whether splatter detection works or not
+take pictures of meatballs rotating
 
-take pictures of chicken rotating
+image the cooking meatballs
 
